@@ -1,0 +1,192 @@
+<html>
+<head>
+  <title>AUDITION NOW!</title>
+  <style>
+    body {
+     background-image: url("https://i.pinimg.com/1200x/ac/da/ba/acdabac8c194f9f59dd1dd10f925293c.jpg");
+background-repeat: no-repeat;
+background-size: cover;
+background-attachment: fixed;
+margin: 0;
+padding: 20px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+color: #4E0423;
+
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      box-sizing: border-box;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 450px;
+      background-color: #F6E2E9;
+      padding: 35px;
+      border-radius: 25px;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+      border: 1px solid #4E0423;
+      box-sizing: border-box;
+    }
+
+    .header-img {
+      width: 100%;
+      height: 140px;
+      object-fit: cover;
+      border-radius: 15px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      margin: 0 0 8px 0;
+      color: #3E2F26;
+      text-align: center;
+      font-size: 28px;
+    }
+
+    .subtitle {
+      margin: 0 0 20px 0;
+      color: #6E5D4F;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    hr {
+      border: none;
+      border-top: 1px solid #FFD3E1;
+      margin-bottom: 20px;
+    }
+
+    label {
+      display: block;
+      margin-bottom: 6px;
+      font-weight: 600;
+      color: #4A3B32;
+      font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    textarea {
+      width: 100%;
+      padding: 12px 15px;
+      margin-bottom: 18px;
+      border: 1.5px solid #4E0423;
+      border-radius: 12px;
+      background-color: #FEFAF3;
+      font-size: 14px;
+      color: #4E0423;
+      box-sizing: border-box;
+      transition: border-color 0.3s, box-shadow 0.3s;
+    }
+
+    input:focus,
+    textarea:focus {
+      outline: none;
+      border-color: #A67B5B;
+      box-shadow: 0 0 6px rgba(166, 123, 91, 0.3);
+    }
+
+    textarea {
+      height: 100px;
+      resize: vertical;
+      font-family: inherit;
+    }
+
+    button {
+      width: 100%;
+      padding: 14px;
+      background-color: #4E0423;
+      color: white;
+      border: none;
+      border-radius: 12px;
+      font-size: 16px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.1s;
+    }
+
+    button:hover {
+      background-color: #E6C8D4;
+    }
+
+    button:active {
+      transform: scale(0.98);
+    }
+
+    .footer-note {
+      text-align: center;
+      font-size: 12px;
+      color: #8C7B6B;
+      margin-top: 16px;
+      margin-bottom: 0;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+
+    <h1>Audition form!</h1>
+    <p class="subtitle">Send a question or feedback here!</p>
+    
+    <form action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="9f21392f-4982-41ed-b685-a2da23ba19cc">
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" placeholder="Full name" required>
+   
+    <div class="form-group">
+        <h4>Grade and Section</h4>
+
+        <div class="radio-option">
+          <input type="radio" id="g7" name="grade" value="Grade 7 St. Bernadette" required>
+          <label for="g7">Grade 7 St. Bernadette</label>
+        </div>
+
+        <div class="radio-option">
+          <input type="radio" id="g8" name="grade" value="Grade 8 St. Mary Goretti">
+          <label for="g8">Grade 8 St. Mary Goretti</label>
+        </div>
+
+        <div class="radio-option">
+          <input type="radio" id="g9a" name="grade" value="Grade 9 St. Agnes">
+          <label for="g9a">Grade 9 St. Agnes</label>
+        </div>
+
+        <div class="radio-option">
+          <input type="radio" id="g9m" name="grade" value="Grade 9 St. Monica">
+          <label for="g9m">Grade 9 St. Monica</label>
+        </div>
+
+        <div class="radio-option">
+          <input type="radio" id="g10" name="grade" value="Grade 10 St. Rita">
+          <label for="g10">Grade 10 St. Rita</label>
+        </div>
+
+        <div class="radio-option">
+          <input type="radio" id="g11" name="grade" value="Grade 11 St. Dominic">
+          <label for="g11">Grade 11 St. Dominic</label>
+        </div>
+
+        <div class="radio-option">
+          <input type="radio" id="g12" name="grade" value="Grade 12 St. Augustine">
+          <label for="g12">Grade 12 St. Augustine</label>
+        </div>
+      </div>
+
+<br><br>
+
+      <label for="email">Email Address</label>
+      <input type="email" id="email" name="email" placeholder="fulladdress@gmail.com" required>
+
+      <label for="message">What song are you gonna sing?</label>
+      <textarea id="message" name="message" placeholder="Needs to be broadway or disney" required></textarea>
+      <p>*note= 1 verse, 1 chorus*</p>
+
+      <button type="submit">Send Email</button>
+    </form>
+  </div>
+</body>
+</html>

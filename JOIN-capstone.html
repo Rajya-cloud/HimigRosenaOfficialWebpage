@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Join Page</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background-color: #f4d9e0; /* Soft pink outer background */
+      color: #4a081d; /* Deep maroon primary text */
+      font-family: 'Anonimous Pro', monospace;
+    }
+
+    .page-container {
+      max-width: 960px;
+      margin: 0 auto;
+      background-color: #ffffff;
+    }
+
+    /* Top Header & Banner */
+    .top-header {
+      display: flex;
+      align-items: center;
+      padding: 15px 30px;
+      gap: 15px;
+      max-width: 80%;
+    }
+
+    .top-header img {
+      width: 100%;
+      height: auto;
+      border-radius: 50%;
+      align: center;
+    }
+
+    .header-banner {
+      background-color: #4a081d;
+      color: #ffffff;
+      padding: 12px 30px;
+      font-weight: bold;
+      letter-spacing: 1px;
+    }
+
+    /* Navigation Bar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+      border-bottom: 1px solid #eee;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+
+    .nav-brand img {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+    }
+
+    .nav-links {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #4a081d;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 8px 14px;
+      border-radius: 5px;
+      transition: 0.2s ease;
+    }
+
+    .nav-links a:hover, .nav-links a.active {
+      background-color: #4a081d;
+      color: #ffffff;
+    }
+  
+    .page-wrapper {
+      max-width: 960px;
+      margin: 30px auto 0;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    
+    .hero-poster-box {
+      width: 100%;
+      height: 100%;
+      background-color: #EAA2CD;
+      overflow: hidden; 
+    }
+
+    .hero-poster-box img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover; 
+      display: block;
+    }
+
+    .policies-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .policies-column {
+      background-color: #ffffff;
+      padding: 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      font-family:Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+      color: black;
+    }
+
+    
+
+   .policy-pink-card {
+      min-height: 250px;         
+      background-color: #F9D5E5;
+      border-radius: 14px;
+      padding: 20px 24px;         
+      font-family:'Times New Roman', Times, serif;
+      font-size:medium;
+      color: black;
+    }
+
+  .policy-pink-card ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+  
+  .policy-pink-card li {
+  margin-bottom: 10px;     
+  line-height: 1.4;
+}
+
+   
+    .bottom-cta-box {
+      background-color: #F9D5E5;
+      padding: 35px 40px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .cta-left {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .join-button-box {
+  width: 85%;
+  height: 75px;
+  background-color: #5C112B;
+  color: #ffffff;
+  font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+  font-size: 26px;
+  letter-spacing: 1px;
+  text-decoration: none;         
+  display: flex;                
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px;           
+  cursor: pointer;              
+  transition: background-color 0.2s ease, transform 0.1s ease;
+    }
+
+
+  .join-button-box:hover {
+  background-color: #7A183A;     
+    }
+ 
+  .join-button-box:active {
+  transform: scale(0.98);       
+    }
+
+    .cta-right {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-align: right;
+   }
+
+  .cta-right h3 {
+  font-size: 22px;
+  margin-bottom: 4px;
+  text-align: right;
+   }
+
+
+    @media (max-width: 768px) {
+      .policies-grid,
+      .bottom-cta-box {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="page-container">
+    
+    <!-- Top School Header -->
+    <header class="top-header">
+      <img src="school.png" alt="School Logo">
+    </header>
+
+    <div class="header-banner">III. JOIN NOW</div>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+      <ul class="nav-links">
+        <li><a href="HOME-capstone.html">HOME</a></li>
+        <li><a href="ABOUT-capstone.html">ABOUT US</a></li>
+        <li><a href="MEMBERS-capstone.html">MEMBERS</a></li>
+        <li><a href="JOIN-capstone.html">JOIN US</a></li>
+      </ul>
+    </nav>
+
+
+  
+  <div class="page-wrapper">
+
+
+  <section class="hero-poster-outer">
+  <div class="hero-poster-box">
+    <img src="JOIN.png" alt="Join Us Poster">
+  </div>
+</section>
+
+    <section class="policies-grid">
+      
+
+      <div class="policies-column">
+        <div class="policies-header-box"></div>
+        <h1>I. POLICIES BEFORE APPLYING</h1>
+        <div class="policy-pink-card">
+           <h1>Attendance</h1>
+        <ul>
+          <li>For both absences and tardiness, members must inform their section leader and the group’s secretary.</li>
+          <br>
+          <li>Each member gets two (2) allowable absences in a month.
+           These are to be used for unexcused absences (e.g. family events, birthday parties, etc.)
+           Some absences are excused (e.g. school events, sickness, bereavement, etc.) but proof will be required for proper documentation.
+          </li>
+          <br>
+          <li>If exceeded, the following consequences will be applied:
+          First offense: verbal warning
+          Second offense: exclusion from next performance
+          Third offense: nullified membership, evaluation</li>
+          <br>
+          <li>There are strict call times set for performances which members are expected to adhere to.</li>
+        </ul>
+        </div>
+        <div class="policy-pink-card">
+          <h1>Rehearsal Schedule</h1>
+          <ul>
+            <li>The rehearsal schedule for the week is sent both to the members and to the parents before 12 noon every Sunday.</li>
+            <br>
+            <li>Usually, rehearsals will happen on Wednesdays and Thursdays from 4:15-6:30 PM and on Saturdays from 10:00AM-3:00 PM. Deviations from this schedule may occur depending on the school’s schedule and 
+            on the competition or performance schedule.</li>
+            <br>
+            <li>Rehearsals may be sectional or tutti. This will be included in the announcement.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="policies-column">
+        <div class="policy-pink-card">
+           <h1>Training Fee</h1>
+           <ul>
+            <li>As per the school’s new contract agreement, each member is to pay ₱1,200 per month. 
+              Given that there are usually 12 sessions a month that each member attends (thrice a week, four weeks in a month), this comes up to only 100 pesos per session.</li>
+            <br>
+            <li>This fee covers multiple things, including but not limited to the choirmaster’s stipend, HR room
+              and Himig Roseña property maintenance, competition and festival costs, and the school’s cut.</li>
+            <br>
+            <li>Payment of these fees is via GCash or bank transfer and is tracked via Google form. This form is sent every month by the group’s treasurer to the members.</li>
+           </ul>
+        </div>
+        <div class="policy-pink-card">
+          <h1>Miscellaneous Policies</h1>
+          <ul>
+          <li>Members are expected to come prepared to rehearsals. Materials they must always bring 
+            are their long black clearbook with their pieces, a pencil for marking, and their own water bottle and food/snacks if necessary. </li>
+          <br>
+          <li>Cell phones are not allowed to be used during rehearsals to maintain the girls’ focus.</li>
+          <br>
+          <li>Cleaners are assigned every rehearsal day by our property custodian to ensure the orderliness of our music room. These are announced at the top of the week. </li>
+          </ul>
+        </div>
+      </div>
+
+    </section>
+
+
+    <section class="bottom-cta-box">
+      
+
+      <div class="cta-left">
+  <a href="JOIN-FORM.html" target="_blank" class="join-button-box"> JOIN NOW
+  </a>
+
+  
+    
+  </div>
+  <div class="cta-right" style>
+    <div >
+      <h1>Contact Information</h1>
+      <h3><strong>HR Manager:</strong><br>09052993572</h3>
+      <h3><strong>HR Moderator:</strong><br>09626387127</h3>
+    </div>
+
+</section>
+</div>
+
+    </section>
+
+  </div>
+
+
+</div> 
+</body>
+</html>
